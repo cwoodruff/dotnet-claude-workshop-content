@@ -1,0 +1,68 @@
+<!--
+  Injected into the <head> of every Retype page.
+  Loads the Claude-inspired type system + accent polish.
+  See static/claude-theme.css for the rules.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link href="/static/claude-theme.css" rel="stylesheet" />
+
+<!--
+  Remember the site password across page loads.
+  Retype 4.6 only caches the unlock key in a module-scoped JS variable, so every
+  full page load (sidebar click, refresh, new tab) re-prompts. This shim stores
+  the password the visitor types in localStorage and, on later loads, re-submits
+  it through Retype's own prompt (#protected-content-password / -ok), so all
+  decryption still happens in Retype's code. A failed auto-attempt clears the
+  stored value so a rotated password just prompts again instead of looping.
+-->
+<script>
+  (function () {
+    var KEY = "retype_site_password";
+
+    function input() { return document.getElementById("protected-content-password"); }
+    function okButton() { return document.getElementById("protected-content-ok"); }
+    function locked() { return !!document.getElementById("protected-content"); }
+
+    // Save whatever the visitor submits manually (Enter triggers .click() too).
+    document.addEventListener("click", function (e) {
+      var ok = okButton();
+      if (ok && (e.target === ok || ok.contains(e.target)) && input() && input().value) {
+        try { localStorage.setItem(KEY, input().value); } catch (_) {}
+      }
+    }, true);
+
+    function autoUnlock() {
+      var saved;
+      try { saved = localStorage.getItem(KEY); } catch (_) { return; }
+      if (!saved || !locked()) return;
+
+      var tries = 0;
+      var timer = setInterval(function () {
+        if (!locked()) { clearInterval(timer); return; } // unlocked
+        var field = input(), ok = okButton();
+        // Retype attaches its click handler asynchronously; keep retrying briefly.
+        if (field && ok) {
+          field.value = saved;
+          ok.click();
+        }
+        if (++tries >= 12) {
+          clearInterval(timer);
+          // Still locked after ~3s: the stored password no longer works.
+          if (locked()) { try { localStorage.removeItem(KEY); } catch (_) {} }
+        }
+      }, 250);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", autoUnlock);
+    } else {
+      autoUnlock();
+    }
+    document.addEventListener("turbo:load", autoUnlock);
+  })();
+</script>

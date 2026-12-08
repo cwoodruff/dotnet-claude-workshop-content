@@ -1,0 +1,9 @@
+# Retype folder configuration for the "Day 1" folder.
+# Controls the left-nav node for this folder. Docs: https://retype.com/configuration/folder/
+# NOTE: order is DESCENDING — higher number = higher in the nav. Give Day 2's index.yml a
+# LOWER order (e.g. 1000) so Day 1 sits above it.
+
+label: "Day 1 · Claude Code Track"
+icon: rocket
+order: 2000
+expanded: false

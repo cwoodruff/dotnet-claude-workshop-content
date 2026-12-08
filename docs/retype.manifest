@@ -1,0 +1,669 @@
+{
+  "version": "4.6.0",
+  "created": "2026-07-08T12:12:47Z",
+  "files": [
+    {
+      "path": ".nojekyll"
+    },
+    {
+      "path": "404.html"
+    },
+    {
+      "path": "about.md"
+    },
+    {
+      "path": "about/index.html"
+    },
+    {
+      "path": "booktracker.md"
+    },
+    {
+      "path": "booktracker/index.html"
+    },
+    {
+      "path": "changelog.md"
+    },
+    {
+      "path": "changelog/index.html"
+    },
+    {
+      "path": "CNAME"
+    },
+    {
+      "path": "day-1/01-before-you-begin.md"
+    },
+    {
+      "path": "day-1/01-before-you-begin/index.html"
+    },
+    {
+      "path": "day-1/02-booktracker-app.md"
+    },
+    {
+      "path": "day-1/02-booktracker-app/index.html"
+    },
+    {
+      "path": "day-1/03-section-1-foundations.md"
+    },
+    {
+      "path": "day-1/03-section-1-foundations/index.html"
+    },
+    {
+      "path": "day-1/04-lab-1-explore.md"
+    },
+    {
+      "path": "day-1/04-lab-1-explore/index.html"
+    },
+    {
+      "path": "day-1/05-section-2-steering.md"
+    },
+    {
+      "path": "day-1/05-section-2-steering/index.html"
+    },
+    {
+      "path": "day-1/06-lab-2-steer.md"
+    },
+    {
+      "path": "day-1/06-lab-2-steer/index.html"
+    },
+    {
+      "path": "day-1/07-section-3-ide-mcp.md"
+    },
+    {
+      "path": "day-1/07-section-3-ide-mcp/index.html"
+    },
+    {
+      "path": "day-1/08-lab-3-mcp.md"
+    },
+    {
+      "path": "day-1/08-lab-3-mcp/index.html"
+    },
+    {
+      "path": "day-1/09-section-4-sdlc.md"
+    },
+    {
+      "path": "day-1/09-section-4-sdlc/index.html"
+    },
+    {
+      "path": "day-1/10-lab-4-spec.md"
+    },
+    {
+      "path": "day-1/10-lab-4-spec/index.html"
+    },
+    {
+      "path": "day-1/11-steering-reference-card.md"
+    },
+    {
+      "path": "day-1/11-steering-reference-card/index.html"
+    },
+    {
+      "path": "day-1/12-command-reference.md"
+    },
+    {
+      "path": "day-1/12-command-reference/index.html"
+    },
+    {
+      "path": "day-1/13-faq.md"
+    },
+    {
+      "path": "day-1/13-faq/index.html"
+    },
+    {
+      "path": "day-1/index.html"
+    },
+    {
+      "path": "day-1/index.md"
+    },
+    {
+      "path": "day-2/01-before-you-begin.md"
+    },
+    {
+      "path": "day-2/01-before-you-begin/index.html"
+    },
+    {
+      "path": "day-2/02-booktracker-ai-extensions.md"
+    },
+    {
+      "path": "day-2/02-booktracker-ai-extensions/index.html"
+    },
+    {
+      "path": "day-2/03-section-1-sdk.md"
+    },
+    {
+      "path": "day-2/03-section-1-sdk/index.html"
+    },
+    {
+      "path": "day-2/04-lab-1-chat.md"
+    },
+    {
+      "path": "day-2/04-lab-1-chat/index.html"
+    },
+    {
+      "path": "day-2/05-section-2-streaming-tools.md"
+    },
+    {
+      "path": "day-2/05-section-2-streaming-tools/index.html"
+    },
+    {
+      "path": "day-2/06-lab-2-agent.md"
+    },
+    {
+      "path": "day-2/06-lab-2-agent/index.html"
+    },
+    {
+      "path": "day-2/07-section-3-rag.md"
+    },
+    {
+      "path": "day-2/07-section-3-rag/index.html"
+    },
+    {
+      "path": "day-2/08-lab-3-rag.md"
+    },
+    {
+      "path": "day-2/08-lab-3-rag/index.html"
+    },
+    {
+      "path": "day-2/09-section-4-mcp.md"
+    },
+    {
+      "path": "day-2/09-section-4-mcp/index.html"
+    },
+    {
+      "path": "day-2/10-lab-4-mcp.md"
+    },
+    {
+      "path": "day-2/10-lab-4-mcp/index.html"
+    },
+    {
+      "path": "day-2/11-section-5-testing-cicd.md"
+    },
+    {
+      "path": "day-2/11-section-5-testing-cicd/index.html"
+    },
+    {
+      "path": "day-2/12-lab-5-cicd.md"
+    },
+    {
+      "path": "day-2/12-lab-5-cicd/index.html"
+    },
+    {
+      "path": "day-2/13-section-6-responsible-ai.md"
+    },
+    {
+      "path": "day-2/13-section-6-responsible-ai/index.html"
+    },
+    {
+      "path": "day-2/14-models-cost-reference.md"
+    },
+    {
+      "path": "day-2/14-models-cost-reference/index.html"
+    },
+    {
+      "path": "day-2/15-faq.md"
+    },
+    {
+      "path": "day-2/15-faq/index.html"
+    },
+    {
+      "path": "day-2/index.html"
+    },
+    {
+      "path": "day-2/index.md"
+    },
+    {
+      "path": "images/favicon.png"
+    },
+    {
+      "path": "images/gear-earth-dark.png"
+    },
+    {
+      "path": "images/gear-earth.png"
+    },
+    {
+      "path": "index.html"
+    },
+    {
+      "path": "index.md"
+    },
+    {
+      "path": "introduction.md"
+    },
+    {
+      "path": "introduction/index.html"
+    },
+    {
+      "path": "labs-instructions/00-c0-setup-and-explore.md"
+    },
+    {
+      "path": "labs-instructions/00-c0-setup-and-explore/index.html"
+    },
+    {
+      "path": "labs-instructions/01-c1-claude-md.md"
+    },
+    {
+      "path": "labs-instructions/01-c1-claude-md/index.html"
+    },
+    {
+      "path": "labs-instructions/02-c2-steering-kit.md"
+    },
+    {
+      "path": "labs-instructions/02-c2-steering-kit/index.html"
+    },
+    {
+      "path": "labs-instructions/03-c3-github-mcp.md"
+    },
+    {
+      "path": "labs-instructions/03-c3-github-mcp/index.html"
+    },
+    {
+      "path": "labs-instructions/04-c4-reading-progress.md"
+    },
+    {
+      "path": "labs-instructions/04-c4-reading-progress/index.html"
+    },
+    {
+      "path": "labs-instructions/05-c5-sdk-chat.md"
+    },
+    {
+      "path": "labs-instructions/05-c5-sdk-chat/index.html"
+    },
+    {
+      "path": "labs-instructions/06-c6-streaming-agent.md"
+    },
+    {
+      "path": "labs-instructions/06-c6-streaming-agent/index.html"
+    },
+    {
+      "path": "labs-instructions/07-c7-rag.md"
+    },
+    {
+      "path": "labs-instructions/07-c7-rag/index.html"
+    },
+    {
+      "path": "labs-instructions/08-c8-mcp-server.md"
+    },
+    {
+      "path": "labs-instructions/08-c8-mcp-server/index.html"
+    },
+    {
+      "path": "labs-instructions/09-c9-tests-cicd.md"
+    },
+    {
+      "path": "labs-instructions/09-c9-tests-cicd/index.html"
+    },
+    {
+      "path": "labs-instructions/10-c10-responsible-ai.md"
+    },
+    {
+      "path": "labs-instructions/10-c10-responsible-ai/index.html"
+    },
+    {
+      "path": "license.md"
+    },
+    {
+      "path": "license/index.html"
+    },
+    {
+      "path": "llms.txt"
+    },
+    {
+      "path": "prerequisites.md"
+    },
+    {
+      "path": "prerequisites/index.html"
+    },
+    {
+      "path": "resources.md"
+    },
+    {
+      "path": "resources/css/retype.css"
+    },
+    {
+      "path": "resources/fonts/Inter-italic-latin-var.woff2"
+    },
+    {
+      "path": "resources/fonts/Inter-roman-latin-var.woff2"
+    },
+    {
+      "path": "resources/index.html"
+    },
+    {
+      "path": "resources/js/config.js"
+    },
+    {
+      "path": "resources/js/instagram.js"
+    },
+    {
+      "path": "resources/js/lunr.js"
+    },
+    {
+      "path": "resources/js/prism.js"
+    },
+    {
+      "path": "resources/js/retype.js"
+    },
+    {
+      "path": "resources/js/search.json"
+    },
+    {
+      "path": "resources/lunr.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/mermaid.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/prism.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/retype.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/retype.LICENSE.txt"
+    },
+    {
+      "path": "robots.txt"
+    },
+    {
+      "path": "sitemap.xml"
+    },
+    {
+      "path": "spec-template.md"
+    },
+    {
+      "path": "spec-template/index.html"
+    },
+    {
+      "path": "static/claude-theme.css"
+    },
+    {
+      "path": "tags/access/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/agenda/index.html"
+    },
+    {
+      "path": "tags/agent/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/api-key/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/architecture/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/booktracker/index.html"
+    },
+    {
+      "path": "tags/c0/index.html"
+    },
+    {
+      "path": "tags/c1/index.html"
+    },
+    {
+      "path": "tags/c10/index.html"
+    },
+    {
+      "path": "tags/c2/index.html"
+    },
+    {
+      "path": "tags/c3/index.html"
+    },
+    {
+      "path": "tags/c4/index.html"
+    },
+    {
+      "path": "tags/c5/index.html"
+    },
+    {
+      "path": "tags/c6/index.html"
+    },
+    {
+      "path": "tags/c7/index.html"
+    },
+    {
+      "path": "tags/c8/index.html"
+    },
+    {
+      "path": "tags/c9/index.html"
+    },
+    {
+      "path": "tags/changelog/index.html"
+    },
+    {
+      "path": "tags/chat/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/cicd/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/claude-md/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/cli/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/csharp/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/day-1/index.html"
+    },
+    {
+      "path": "tags/day-2/index.html"
+    },
+    {
+      "path": "tags/debugging/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/embeddings/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/faq/index.html"
+    },
+    {
+      "path": "tags/fixes/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/fundamentals/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/github/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/governance/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/handout/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/history/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/hooks/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/ide/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/index.html"
+    },
+    {
+      "path": "tags/lab/index.html"
+    },
+    {
+      "path": "tags/links/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/mcp/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/models/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/overview/index.html"
+    },
+    {
+      "path": "tags/plugin/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/prerequisites/index.html"
+    },
+    {
+      "path": "tags/pricing/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/qdrant/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/rag/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/reference/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/references/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/resources/index.html"
+    },
+    {
+      "path": "tags/responsible-ai/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/rules/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/sample-app/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/schedule/index.html"
+    },
+    {
+      "path": "tags/sdk/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/sdlc/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/section-1/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/section-2/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/section-3/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/section-4/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/section-5/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/section-6/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/security/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/setup/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/skills/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/spec/index.html"
+    },
+    {
+      "path": "tags/specification/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/steering/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/streaming/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/subagents/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/support/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/testing/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/tests/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/tool-calling/index.html",
+      "old": true
+    },
+    {
+      "path": "tags/troubleshooting/index.html"
+    },
+    {
+      "path": "tags/versions/index.html",
+      "old": true
+    },
+    {
+      "path": "troubleshooting.md"
+    },
+    {
+      "path": "troubleshooting/index.html"
+    },
+    {
+      "path": "workshop-agenda.md"
+    },
+    {
+      "path": "workshop-agenda/index.html"
+    }
+  ]
+}

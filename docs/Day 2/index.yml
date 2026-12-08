@@ -1,0 +1,9 @@
+# Retype folder configuration for the "Day 2" folder.
+# Controls the left-nav node for this folder. Docs: https://retype.com/configuration/folder/
+# NOTE: order is DESCENDING — higher number = higher in the nav. This value (1000) is LOWER
+# than Day 1's index.yml (2000), so Day 2 sits BELOW Day 1 in the navigation.
+
+label: "Day 2 · Anthropic API Track"
+icon: cpu
+order: 1000
+expanded: false

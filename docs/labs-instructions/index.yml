@@ -1,0 +1,11 @@
+# Retype folder configuration for the "labs-instructions" folder.
+# Controls the left-nav node for this folder. Docs: https://retype.com/configuration/folder/
+# NOTE: order is DESCENDING — higher number = higher in the nav. 500 is LOWER than Day 1 (2000)
+# and Day 2 (1000), so the lab workbook sits BELOW (after) Day 2 in the navigation.
+# The pages inside use order 110 (C0) down to 10 (C10), so the labs read C0 → C10 top-to-bottom.
+
+label: "Lab Workbook"
+icon: checklist
+order: 500
+expanded: false
+visibility: protected
