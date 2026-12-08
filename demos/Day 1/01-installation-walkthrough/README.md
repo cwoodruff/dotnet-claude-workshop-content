@@ -11,7 +11,7 @@
 
 ## What this demo teaches
 
-- The install paths per OS: one native-installer line each, `curl ... | bash` on macOS/Linux and `irm ... | iex` in Windows PowerShell. No Node.js, no WSL2; the hooks later today are C# files that run the same everywhere.
+- The install paths per OS: one native-installer line each, `curl ... | bash -s stable` on macOS/Linux and the `[scriptblock]` form ending in `stable` in Windows PowerShell. No Node.js, no WSL2; the hooks later today are C# files that run the same everywhere.
 - Authentication options: browser **OAuth with a Claude.ai Pro/Max subscription** (recommended today, no keys to manage) vs. an `ANTHROPIC_API_KEY` (the pay-as-you-go path attendees will use on Day 2).
 - The two ways to run the same agent: the interactive REPL (`claude`) and one-shot mode (`claude "prompt"`).
 - "Same agent, three surfaces" — terminal today; VS Code and JetBrains come in Section 3.
@@ -30,7 +30,7 @@ Stage all of this **before doors open** (it is on the night-before checklist):
 
 ## Step-by-step script
 
-1. **Frame it (30 s).** Point at slide 7. Say: "One line on every OS. curl on macOS and Linux, irm in PowerShell on Windows. No Node, no WSL."
+1. **Frame it (30 s).** Point at slide 7. Say: "One line on every OS. curl on macOS and Linux, irm in PowerShell on Windows, both ending in stable. No Node, no WSL."
 
 2. **Install.** Type and run, narrating that Windows attendees run the PowerShell line instead:
 
@@ -42,7 +42,7 @@ Stage all of this **before doors open** (it is on the night-before checklist):
    & ([scriptblock]::Create((irm https://claude.ai/install.ps1))) stable
    ```
 
-   Say why it ends in `stable`: it pins everyone to 2.1.332, the version the labs were tested on. Anyone who already installed a newer build runs `claude install stable`.
+   Say why it ends in `stable`: it keeps everyone on the stable channel, 2.1.332 today, the version the labs were tested on, instead of the newest build. Anyone who already installed a newer build runs `claude install stable`.
 
    **Expected output:** the installer downloads Claude Code and reports where it installed it (if it's already installed, say so out loud, it's fine). Takes 15–60 s on conference Wi-Fi. If `claude` isn't found afterward, open a new terminal so it picks up the updated `PATH`.
 
@@ -52,7 +52,7 @@ Stage all of this **before doors open** (it is on the night-before checklist):
    claude --version
    ```
 
-   **Expected output:** `2.1.332 (Claude Code)`. Say: "That's your readiness check — if this prints a version, the install is done. This exact command is the first line of Lab 1 Part A."
+   **Expected output:** `2.1.332 (Claude Code)`, the stable build as of December 8. Say: "That's your readiness check — if this prints a version, the install is done. This exact command is the first line of Lab 1 Part A."
 
 4. **First run → OAuth.**
 
@@ -84,7 +84,7 @@ Stage all of this **before doors open** (it is on the night-before checklist):
 
 - **Install fails on the demo machine:** don't debug live past ~90 seconds. Fall back to an attendee who is already set up — put their screen on the projector (or narrate over their shoulder) and fix your machine during Lab 1. The show goes on.
 - **`claude: command not found` right after install** (the most common failure): the terminal predates the install. Open a new terminal; if it's still missing, check the installer's folder (`~/.local/bin` on macOS/Linux) is on `PATH`. On an attendee machine, point them at the `claude: command not found` entry in Troubleshooting.
-- **Windows attendee in CMD:** use the PowerShell line (`irm ... | iex` is PowerShell syntax). Open PowerShell or Windows Terminal and rerun it.
+- **Windows attendee in CMD:** use the PowerShell line (the `[scriptblock]` form is PowerShell syntax). Open PowerShell or Windows Terminal and rerun it.
 - **OAuth browser hop fails / wrong account:** sign out of Claude.ai in the browser, re-run `claude`, sign in with the paid account. If the room's network blocks the callback, use the API-key path as a visible fallback (`export ANTHROPIC_API_KEY=...` from a key you have staged — never show the key on screen).
 - **Conference Wi-Fi dies mid-install:** switch to your phone hotspot. Keep it handy: every later demo still needs Claude Code's model connection, even when it only reads local files.
 
