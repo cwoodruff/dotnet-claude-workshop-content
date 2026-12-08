@@ -1,6 +1,7 @@
 ---
 name: test-writer
-description: Use to write or extend xUnit tests for a BookTracker class, such as "write tests for
+description: >-
+  Use to write or extend xUnit tests for a BookTracker class, such as "write tests for
   BookService" or "add test coverage for ...". Good for running in the background: it reads the
   class and the existing tests, writes the test file, runs it, and hands back a short summary.
 tools: Read, Grep, Glob, Write, Edit, Bash
