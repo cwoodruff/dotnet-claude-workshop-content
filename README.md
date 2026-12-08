@@ -50,7 +50,8 @@ Each directory under `src/` (`c0`–`c10`) is a **complete, independently builda
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download) — also runs the workshop's C# hooks, so there's nothing else to install for them
 - [Claude Code](https://claude.com/claude-code) (Day 1), from the native installer — no Node.js needed:
-  `curl -fsSL https://claude.ai/install.sh | bash` on macOS and Linux, `irm https://claude.ai/install.ps1 | iex` in Windows PowerShell
+  `curl -fsSL https://claude.ai/install.sh | bash -s stable` on macOS and Linux, `& ([scriptblock]::Create((irm https://claude.ai/install.ps1))) stable` in Windows PowerShell.
+  `stable` keeps you on Claude Code's stable channel, 2.1.332 on December 8, the version the labs were tested on; `claude install stable` moves an existing install to it
 - An Anthropic API key (Day 2). The app uses Claude Opus 5.5; CI review uses Claude Sonnet 5.5.
 - [Docker](https://www.docker.com/) — for Qdrant (c7+) and Testcontainers-based tests (c9+)
 
