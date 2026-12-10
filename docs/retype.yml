@@ -79,8 +79,6 @@ search:
   placeholder: Search
 backlinks:
   enabled: false
-# Password for the visibility: protected pages (the whole site). Undocumented but
-# supported project-level option — lets `npx retypeapp watch docs` run without
-# --password. CI also passes the same value via the RETYPE_PASSWORD secret in
-# .github/workflows/retype-action.yml; when rotating the password, change BOTH.
-password: "P@55w0rd!!"
+# The password for visibility: protected pages is not stored here. Pass it at
+# build time: locally with `npx retypeapp watch docs --password <value>`, and in
+# CI via the RETYPE_PASSWORD secret in .github/workflows/retype-action.yml.
